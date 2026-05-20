@@ -55,3 +55,5 @@ Types: `feat`, `fix`, `docs`, `test`, `refactor`, `perf`, `chore`
 Full details: `docs/contributing.md` | Architecture: `docs/architecture.md`
 
 Tool docs under `docs/tools/` are auto-generated — run `uv run python scripts/generate_tool_docs.py` after adding or modifying tools.
+
+## test
